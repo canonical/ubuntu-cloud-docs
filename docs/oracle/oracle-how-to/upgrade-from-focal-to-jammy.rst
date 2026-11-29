@@ -9,7 +9,7 @@ Upgrade from Ubuntu 20.04 LTS (Focal) to 22.04 LTS (Jammy)
 General Advice
 ---------------
 
-Once you have decided to upgrade your system, the next question is how? There are two options depending on whether your system is setup/deployed with automation or whether it requires manual configuration.
+Once you have decided to upgrade your system, the next question is how? There are two options depending on whether your system is set up/deployed with automation or whether it requires manual configuration.
 
 For fully automated system deployments it is recommended to redeploy with new Jammy instances instead of upgrading from Focal.
 

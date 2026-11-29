@@ -15,7 +15,7 @@ marketplace does not include 24x7 SLA-backed support by default. Additional supp
 
 Contact azure@ubuntu.com for additional support options on Azure.
 
-An Ubuntu Pro subscription also provides access to our `Knowledge Base`_ which is a repository of technical documentation, how-to-guides, and tutorials on Canonical products.
+An Ubuntu Pro subscription also provides access to our `Knowledge Base`_ which is a repository of technical documentation, how-to guides, and tutorials on Canonical products.
 
 
 Azure support
@@ -24,7 +24,7 @@ Azure support
 Technical support for Azure is available for those with a `support plan`_.
 
 
-Public Bug Tracker
+Public bug tracker
 ------------------
 
 The Canonical Public Cloud (CPC) team maintains a bug tracker for all cloud images. If you find

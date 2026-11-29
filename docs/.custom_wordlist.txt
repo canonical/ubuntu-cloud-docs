@@ -361,7 +361,6 @@ SLiM
 SmartOS
 Snapcraft
 SNP
-softwares
 sqlcmd
 SquashFS
 Syft

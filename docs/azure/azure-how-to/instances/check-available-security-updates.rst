@@ -12,7 +12,7 @@ Check for available security updates using Azure Update Manager
 Check updates for a specific VM
 -------------------------------
 
-To check the security assessment for a specific VM, navigate to the VM and select "Updates". You should see something like:
+To check the security assessment for a specific VM, navigate to the VM and select **Updates**. You should see something like:
 
 .. image:: ../instances/check-available-security-updates/single_machine.png
    :alt: Azure Update Manager single VM view
