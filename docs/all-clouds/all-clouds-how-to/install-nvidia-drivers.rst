@@ -12,14 +12,14 @@ The ``--gpgpu`` option selects headless server drivers for the detected GPU, arc
 Prerequisites
 -------------
 
-You need:
+You will need:
 
 * An Ubuntu instance with an attached NVIDIA GPU.
 * Command-line access with ``sudo`` privileges.
 * Access to the Ubuntu archive, including the ``restricted`` component and updates for your Ubuntu release.
 
 Some instance types need a specific driver branch or additional software.
-Check your cloud provider's requirements before you install a driver:
+Before you install a driver, check your cloud provider's requirements as follows:
 
 * AWS: :ref:`aws:install-nvidia-drivers`
 * Azure: `Azure NVIDIA driver setup`_
@@ -33,7 +33,7 @@ Check your cloud provider's requirements before you install a driver:
 Prepare the instance
 --------------------
 
-Upgrade the system and reboot first so the running kernel matches the latest prebuilt ``linux-modules-nvidia-*`` packages in the Ubuntu archive.
+First, upgrade and reboot the system so that the running kernel matches the latest prebuilt ``linux-modules-nvidia-*`` packages in the Ubuntu archive.
 
 1. Update the package index and upgrade installed packages:
 
@@ -71,22 +71,20 @@ Install a compute driver
 
       sudo ubuntu-drivers install --gpgpu
 
-   .. note::
+   If your workload requires a specific branch, pass the exact name shown by ``list`` without the ``nvidia-driver-`` prefix.
+   For example:
 
-      If your workload requires a specific branch, pass the exact name shown by ``list`` without the ``nvidia-driver-`` prefix.
-      For example:
+   .. code-block:: bash
 
-      .. code-block:: bash
+      sudo ubuntu-drivers install --gpgpu nvidia:580-server-open
 
-         sudo ubuntu-drivers install --gpgpu nvidia:580-server-open
+   Or, for the proprietary kernel module variant:
 
-      Or, for the proprietary kernel module variant:
+   .. code-block:: bash
 
-      .. code-block:: bash
+      sudo ubuntu-drivers install --gpgpu nvidia:580-server
 
-         sudo ubuntu-drivers install --gpgpu nvidia:580-server
-
-      Open kernel modules require a Turing or later GPU.
+   Open kernel modules require a Turing or later GPU.
 
 3. Check which driver branch was installed:
 
@@ -96,7 +94,7 @@ Install a compute driver
 
    The package name includes the installed branch, for example ``nvidia-headless-no-dkms-580-server-open``.
 
-4. Install the matching NVIDIA utilities (which provide ``nvidia-smi``):
+4. Install the corresponding NVIDIA utilities (which provide ``nvidia-smi``):
 
    .. code-block:: bash
 
@@ -117,26 +115,26 @@ Install a compute driver
 Verify the installation
 -----------------------
 
-Check that the driver is loaded and can access the GPU:
+1. Check that the driver is loaded and can access the GPU:
 
-.. code-block:: bash
+   .. code-block:: bash
 
-   nvidia-smi
+      nvidia-smi
 
-The output shows the GPU, the loaded driver version, and the highest CUDA version supported by the driver.
-Installing the driver does not install the CUDA Toolkit.
-For CUDA development tools, see `CUDA Toolkit installation`_.
+   The output shows the GPU, the loaded driver version, and the highest CUDA version supported by the driver.
+   Installing the driver does not install the CUDA Toolkit.
+   For CUDA development tools, see `CUDA Toolkit installation`_.
 
-If ``nvidia-smi`` is not installed, check the loaded kernel module directly:
+2. If ``nvidia-smi`` is not installed, check the loaded kernel module directly:
 
-.. code-block:: bash
+   .. code-block:: bash
 
-   cat /proc/driver/nvidia/version
+      cat /proc/driver/nvidia/version
 
 Kernel modules and Secure Boot
 ------------------------------
 
-When the Ubuntu archive has prebuilt NVIDIA kernel modules for your kernel and architecture, ``ubuntu-drivers`` installs them.
+When the Ubuntu archive contains prebuilt NVIDIA kernel modules for your kernel and architecture, ``ubuntu-drivers`` installs them.
 Canonical signs these modules, so they load with Secure Boot enabled and do not need a local DKMS build.
 
 If no matching prebuilt modules exist, check for kernel updates first.
