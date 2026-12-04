@@ -21,7 +21,7 @@ SQL Server support varies per Ubuntu version. Consult the `SQL Server on Ubuntu 
 
 Pick an Ubuntu image
 --------------------
-Once you know what Ubuntu version you need you can consult :ref:`How to Find Ubuntu images on Azure <find-ubuntu-images>` to find all Ubuntu offerings on Azure. If you are unsure about which Ubuntu product to use (Pro vs non-Pro, FIPS etc.) see :ref:`Canonical's offerings on Azure <canonical-offerings>` for an explanation.
+Once you know what Ubuntu version you need you can consult :ref:`How to find Ubuntu images on Azure <find-ubuntu-images>` to find all Ubuntu offerings on Azure. If you are unsure about which Ubuntu product to use (Pro vs non-Pro, FIPS etc.) see :ref:`Canonical's offerings on Azure <canonical-offerings>` for an explanation.
 
 Launching an Ubuntu VM
 ----------------------
@@ -29,11 +29,11 @@ Once you have chosen your image you have two options for creating your VM.
 
 With Azure Portal
 ~~~~~~~~~~~~~~~~~
-Click the **Quick start** link for your image in :ref:`How to Find Ubuntu images on Azure <find-ubuntu-images>`. This will take you to the `Azure portal <https://portal.azure.com/>`_ where you will be guided through the VM creation process.
+Click the **Quick start** link for your image in :ref:`How to find Ubuntu images on Azure <find-ubuntu-images>`. This will take you to the `Azure portal <https://portal.azure.com/>`_ where you will be guided through the VM creation process.
 
 With Azure CLI
 ~~~~~~~~~~~~~~
-Take the URN for your image in :ref:`How to Find Ubuntu images on Azure <find-ubuntu-images>` and then follow :ref:`How to Launch Ubuntu images on Azure <launch-ubuntu-images>` to create the VM with the Azure CLI.
+Take the URN for your image in :ref:`How to find Ubuntu images on Azure <find-ubuntu-images>` and then follow :ref:`How to Launch Ubuntu images on Azure <launch-ubuntu-images>` to create the VM with the Azure CLI.
 
 Install and configure SQL Server
 --------------------------------

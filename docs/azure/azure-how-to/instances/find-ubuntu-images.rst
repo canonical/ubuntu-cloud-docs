@@ -555,8 +555,8 @@ To learn more about CIS compliance: `CIS compliance with Ubuntu LTS <https://doc
 Ubuntu Pro 22.04 LTS Minimal with CIS hardening - Jammy Jellyfish
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
-| Quick start (Level 1): `Ubuntu Pro 22.04 LTS Minimal with CIS hardening (Level 1) on Azure  <https://portal.azure.com/#create/canonical.ubuntu-22_04-ltsubuntu-pro-minimal-cis-level-1>`_
-| Quick start (Level 2): `Ubuntu Pro 22.04 LTS Minimal with CIS hardening (Level 2) on Azure  <https://portal.azure.com/#create/canonical.ubuntu-22_04-ltsubuntu-pro-minimal-cis-level-2>`_
+| Quick start (Level 1): `Ubuntu Pro 22.04 LTS Minimal with CIS Hardening (Level 1) on Azure  <https://portal.azure.com/#create/canonical.ubuntu-22_04-ltsubuntu-pro-minimal-cis-level-1>`_
+| Quick start (Level 2): `Ubuntu Pro 22.04 LTS Minimal with CIS Hardening (Level 2) on Azure  <https://portal.azure.com/#create/canonical.ubuntu-22_04-ltsubuntu-pro-minimal-cis-level-2>`_
 
 .. list-table::
    :widths: 10 10 12 68
@@ -583,12 +583,12 @@ Ubuntu Pro 22.04 LTS Minimal with CIS hardening - Jammy Jellyfish
      - Gen1
      - ``Canonical:ubuntu-22_04-lts:ubuntu-pro-minimal-cis-level-2-gen1:latest``
 
-Ubuntu Pro 20.04 LTS Minimal with CIS hardening - Focal Fossa
+Ubuntu Pro 20.04 LTS Minimal with CIS Hardening - Focal Fossa
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 .. note:: The images under this offer are hardened against the CIS Level 2 Benchmark.
 
-Quick start: `Ubuntu Pro 20.04 LTS Minimal with CIS hardening on Azure  <https://portal.azure.com/#create/canonical.0001-com-ubuntu-pro-minimal-cis-focalpro-cis-minimal-20_04>`_
+Quick start: `Ubuntu Pro 20.04 LTS Minimal with CIS Hardening on Azure  <https://portal.azure.com/#create/canonical.0001-com-ubuntu-pro-minimal-cis-focalpro-cis-minimal-20_04>`_
 
 .. list-table::
    :widths: 10 12 78
