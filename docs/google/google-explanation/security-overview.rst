@@ -6,7 +6,7 @@
 Security features with Ubuntu on GCP
 ====================================
 
-Ubuntu images on Google Cloud include the security features provided by both Ubuntu and GCP. Some of these features might need to be specifically enabled. This explanation provides pointers to these features and to the specific how-to guides that help you enable them.
+Ubuntu images on Google Cloud include security features from both Ubuntu and GCP. Some features require explicit enabling. This explanation provides pointers to these features and to the specific how-to guides that help you enable them.
 
 
 Ubuntu security features

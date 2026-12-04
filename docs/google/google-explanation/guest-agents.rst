@@ -15,8 +15,8 @@ There are four different "guest agents" installed on Ubuntu images in GCP, each 
 
 ``google-guest-agent``
 ----------------------
-This package is installed on Ubuntu images to facilitate the different platform features available in GCP.
-It's written in ``Go`` and can be described as having two main components:
+This package enables GCP platform features on Ubuntu images.
+It's written in ``Go`` and has two main components:
 
 #. The ``google-metadata-script-runner`` binary, which enables users to run bespoke scripts on VM startup and VM shutdown
 #. The ``daemon``, which handles the following on the VM:
@@ -31,7 +31,7 @@ It's written in ``Go`` and can be described as having two main components:
 
 ``gce-compute-image-packages``
 ------------------------------
-This package (written in ``BASH``) is a collection of different configuration scripts that are dropped into the ``.d`` directories of the following:
+This BASH package is a collection of configuration scripts installed in the ``.d`` directories of the following services:
 
 * ``apt``
 * ``dhcp``

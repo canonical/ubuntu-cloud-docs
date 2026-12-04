@@ -120,7 +120,7 @@ You can access your Pro Kubernetes cluster from any working environment with a K
 Allow external access to control plane VM
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**HTTPS traffic access** - On your google console, select the ``k8s-main`` instance and in the details page, go to :guilabel:`Edit` > :guilabel:`Networking` > :guilabel:`Firewalls` and enable :guilabel:`Allow HTTPS traffic`.
+**HTTPS traffic access** - On your Google console, select the `k8s-main` instance and in the details page, go to **Edit** > **Networking** > **Firewalls** and enable **Allow HTTPS traffic**.
 
 **Kubernetes port access** - Allow access to the Kubernetes port (16443 - found in response to the ``kubectl cluster-info`` command above), by creating a firewall rule in the `VPC firewall rules`_. For instructions on how to do that, refer to the `Google Cloud VPC docs`_.
 

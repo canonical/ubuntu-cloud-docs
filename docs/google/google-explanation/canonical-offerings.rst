@@ -6,17 +6,16 @@
 Canonical's offerings on GCP
 ============================
 
-Canonical works closely with Google to ensure Ubuntu images support the latest GCP features. An optimized Ubuntu GCP kernel, built in collaboration with Google, delivers the very
-best performance for scale-out, optimized workloads on the Google Cloud hypervisor. This makes Ubuntu a popular choice for both virtual machines 
+Canonical works closely with Google to ensure Ubuntu images support the latest GCP features. The optimized ``linux-gcp`` kernel, built in collaboration with Google, delivers excellent performance for scale-out workloads on the Google Cloud hypervisor. This makes Ubuntu a popular choice for both virtual machines 
 and container workloads.
 
-The optimized ``linux-gcp`` kernel enables accelerated networking with the Compute Engine Virtual Ethernet device and support for the latest Google ARM Tau VM. These advantages contribute to Ubuntu being the default host images for Anthos Multi-cloud.
+The ``linux-gcp`` kernel enables accelerated networking with the Compute Engine Virtual Ethernet device and supports the latest Google ARM Tau VMs. These advantages are part of the reason why Ubuntu is the default host image for Anthos Multi-cloud.
 
-The Ubuntu images support secure boot, with signed NVIDIA drivers available for workloads requiring access to vGPU compute acceleration. For instances that require confidential compute, Ubuntu images have been SEV-capable since 18.04 with `SEV-SNP`_ and `Intel TDX`_ support currently in private preview.
+Ubuntu images support secure boot, with signed NVIDIA drivers available for workloads that require access to vGPU compute acceleration. For instances that require confidential compute, Ubuntu images have been SEV-capable since 18.04 with `SEV-SNP`_ and `Intel TDX`_ support currently in private preview.
 
-Ubuntu images are updated regularly with fixes that address the latest CVEs to ensure applications remain free from vulnerabilities.
+Ubuntu images receive regular updates addressing the latest CVEs to ensure that applications remain free from vulnerabilities.
 
-Another useful feature is the native integration of Ubuntu images with the Administrator console, enabling patch management and :ref:`in-place upgrade of Ubuntu LTS images to Ubuntu Pro <upgrade-in-place-from-lts-to-pro>` without the need for workload redeployment.
+Another useful feature is the native integration of Ubuntu images with the Administrator console, enabling patch management and :ref:`in-place upgrade of Ubuntu LTS images to Ubuntu Pro <upgrade-in-place-from-lts-to-pro>` without the need to redeploy workloads.
 
 
 
@@ -39,25 +38,25 @@ If you do not want to roll to a new kernel, and want to stay on the base kernel 
 Kernel variants
 ~~~~~~~~~~~~~~~
 
-Canonical provides different kernel variants, all optimized for GCP. They are available in the APT archives, and can be installed with the ``apt install`` command.
+Canonical provides different kernel variants, all optimized for GCP. They are available in the APT archives and can be installed with the ``apt install`` command.
 
 **For GCE (Compute Engine) instances:**
 
 For x86_64 instances:
 
-* ``linux-gcp-lts-<release>``: Where <release> is replaced by an LTS Ubuntu version, such as 18.04, 20.04, 22.04 or 24.04. This kernel does not roll and sticks to the original kernel present in the Ubuntu release, for the life of the release (e.g.: linux-gcp-lts-24.04 will always point to a 6.8 kernel for the life of Ubuntu 24.04 LTS).
-* ``linux-gcp-edge``: The -edge kernel provides early access to the next HWE kernel. It is fully supported, but is less exposed to real world use cases since it is relatively new. It eventually transitions to the linux-gcp kernel. It can for instance be used for testing the upcoming kernels in your specific environment.
+* ``linux-gcp-lts-<release>``: Where <release> is replaced by an LTS Ubuntu version, such as 18.04, 20.04, 22.04 or 24.04. This kernel does not roll and remains on the original kernel version for the entire release lifetime. For example, `linux-gcp-lts-24.04` will always point to a 6.8 kernel for the life of Ubuntu 24.04 LTS.
+* ``linux-gcp-edge``: Provides early access to the next HWE kernel. It is fully supported but less exposed to real-world use cases since it is relatively new. It eventually transitions to ``linux-gcp``. It can for instance be used for testing the upcoming kernels in your specific environment.
 
 For ARM64 instances, we have four variants - the two mentioned above for x86_64 instances and two more:
 
-* ``linux-gcp-64k``: This variant uses 64k memory pages by default (instead of the standard 4k). It is optimized for high-performance networking and memory-intensive workloads on ARM-based infrastructure.
+* ``linux-gcp-64k``: Uses 64k memory pages by default instead of the standard 4k. It is optimized for high-performance networking and memory-intensive workloads on ARM-based infrastructure.
 
-* ``linux-gcp-64k-edge``: This variant provides early access to the next HWE kernel that is configured to use 64k memory pages by default.
+* ``linux-gcp-64k-edge``: Provides early access to the next HWE kernel configured to use 64k memory pages by default.
 
 **For GKE (Kubernetes Engine) node images:**
 
 * ``linux-gke``: The default kernel for GKE node images, optimized for Kubernetes workloads.
-* ``linux-gke-64k``: For ARM64 GKE nodes, a 64k page size variant is available for improved performance in high-memory scenarios. This is available starting from GKE version 1.34.
+* ``linux-gke-64k``: An ARM64 variant with 64k page size for improved performance in high-memory scenarios. Available starting with GKE version 1.34.
 * ``linux-gke-lts-<release>``: Non-rolling kernel variant that stays on the original LTS kernel version.
 
 
