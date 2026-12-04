@@ -64,7 +64,7 @@ A given image is not tested just once. The internal test stage is organized as a
 
 Running every suite on every machine type and every disk type would be prohibitively slow and costly, so only a deliberate, representative subset of the full set of combinations is selected for testing. This subset is chosen to span a spread of CPU families from **AMD, Intel and Arm** and the range of Compute Engine storage options, so that regressions which only appear on a particular processor generation or storage type are still caught before an image is released. Suites that exercise a specific hardware capability are run on the machine types that provide it: confidential-computing suites on confidential-VM-capable machines, GPU suites on GPU-enabled machines, and so on.
 
-Cloud Image Tests (CIT)
+Cloud image tests (CIT)
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 We also run Google's own `cloud-image-tests`_ (CIT), the same upstream test suite Google uses to validate guest images for Compute Engine. Running CIT gives independent assurance that Ubuntu images meet Google's expectations for a Compute Engine guest. The suites cover areas including:

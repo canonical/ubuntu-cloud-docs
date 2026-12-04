@@ -15,7 +15,7 @@ We'll be using Ubuntu Pro 22.04 LTS as the base image, although the steps should
 Create a golden image
 ---------------------
 
-In your Google Cloud console, search for the 'Cloud Shell' product and open it by selecting :guilabel:`Go to console`. Once in, look for the available Ubuntu Pro images:
+In your Google Cloud console, search for the 'Cloud Shell' product and open it by selecting **Go to console**. Once in, look for the available Ubuntu Pro images:
 
 .. code::
     
@@ -150,10 +150,10 @@ Share the golden image
 
 To share this golden image with other users, you'll need to add them as principals and assign the `Compute Image User` role to them. This will give them permission to list, read, and use the image but not to modify it.
 
-Go to your `image gallery`_, select the image that you just created. In the INFO PANEL on the right, select :guilabel:`PERMISSIONS` > :guilabel:`ADD PRINCIPAL`:
+Go to your `image gallery`_, select the image that you just created. In the **INFO PANEL** on the right, select **PERMISSIONS** > **ADD PRINCIPAL**:
 
-* In the `Add principals` field insert the email addresses of all the users that you want to share your image with. 
-* In the `Assign roles` field, select :guilabel:`Compute Engine` > :guilabel:`Compute Image User`
+* In the **Add principals** field insert the email addresses of all the users that you want to share your image with. 
+* In the **Assign roles** field, select **Compute Engine** > **Compute Image User**.
 
 On saving these settings, the specified users will have access to the image. 
 
