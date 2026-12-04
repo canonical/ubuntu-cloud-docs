@@ -37,7 +37,7 @@ SKU naming conventions
 
 An offer is composed of one or more underlying plans. Each plan represents a specific :ref:`product <canonical-offerings>`, but that plan may have a subset of SKUs to differentiate architecture and Hyper-V generation.
 
-Canonical generally produces three SKUs per plan:
+For each plan, Canonical generally produces three SKUs:
 
 - AMD64 architecture with Hyper-V Generation 2
 - AMD64 architecture with Hyper-V Generation 1

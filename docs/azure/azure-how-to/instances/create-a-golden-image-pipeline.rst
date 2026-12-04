@@ -26,7 +26,7 @@ Set up your Azure credentials
 
 To create the pipeline, we are going to use a sample application that uses the Azure Go SDK to interact with Azure. To authenticate with the Azure Go SDK you'll need an Azure service principal with a client secret. For details on how to create one, refer to Azure's documentation for `creating an Azure service principal`_.
 
-If you don't want to manually create and setup the managed identity needed by AIB, ensure that you assign the owner role to the service principal.
+If you don't want to manually create and set up the managed identity needed by AIB, ensure that you assign the owner role to the service principal.
  
 To authenticate with Azure in later steps, you'll need your:
 

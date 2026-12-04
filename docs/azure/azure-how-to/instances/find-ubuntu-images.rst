@@ -552,7 +552,7 @@ CIS Hardened offer
 
 To learn more about CIS compliance: `CIS compliance with Ubuntu LTS <https://documentation.ubuntu.com/security/compliance/usg/cis/>`_
 
-Ubuntu Pro 22.04 LTS Minimal with CIS Hardening - Jammy Jellyfish
+Ubuntu Pro 22.04 LTS Minimal with CIS hardening - Jammy Jellyfish
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 | Quick start (Level 1): `Ubuntu Pro 22.04 LTS Minimal with CIS Hardening (Level 1) on Azure  <https://portal.azure.com/#create/canonical.ubuntu-22_04-ltsubuntu-pro-minimal-cis-level-1>`_

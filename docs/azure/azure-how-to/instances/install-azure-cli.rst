@@ -9,7 +9,7 @@ Install Azure CLI on Ubuntu
 
 This documentation is based on the `official Azure documentation <https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-linux?pivots=apt#option-2-step-by-step-installation-instructions>`_.
 
-Install a few pre-requisites::
+Install a few prerequisites::
 
    sudo apt-get update
    sudo apt-get install apt-transport-https ca-certificates curl gnupg lsb-release

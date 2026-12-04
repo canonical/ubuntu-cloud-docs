@@ -421,16 +421,16 @@ Once the build process is completed, the status will change from “Running” t
     }
 
 
-Create a VM - using the Portal
+Create a VM - using the portal
 ------------------------------
 
 To create a VM based on the golden image, in the portal:
 
-#. Go to *Azure services* > *Virtual Machines* > *Create* > *Virtual machine*
-#. Open the *See all images* link located below the *Image* field drop-down
-#. Select *Shared Images* from the column on the left
-#. Choose your golden image and it should now be the selected image in the *Image* field
-#. Complete the remaining fields as per your requirements and select *Review + Create*
+#. Go to **Azure services** > **Virtual Machines** > **Create** > **Virtual machine**
+#. Open the **See all images** link located below the **Image** field drop-down
+#. Select **Shared Images** from the column on the left
+#. Select your golden image. It should now appear as the selected image in the **Image** field
+#. Complete the remaining fields as per your requirements and select **Review + Create**
 
 
 Create a VM - using the CLI

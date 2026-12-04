@@ -57,7 +57,7 @@ This documentation uses the `Diátaxis documentation structure <https://diataxis
 
 * :ref:`How-to guides <azure-how-to-index>` assume you have basic familiarity with Ubuntu images on Azure and want to achieve specific goals. They are instructions covering key operations and common tasks involving the use of Ubuntu on Azure.
 
-* :ref:`Explanation <azure-explanation-index>` includes topic overviews, background and context and detailed discussion. These include key topics, such as our offerings, security features, package maintenance our image retention policy.
+* :ref:`Explanation <azure-explanation-index>` includes topic overviews, background and context and detailed discussion. These include key topics, such as our offerings, security features, package maintenance, and our image retention policy.
 
 ---------
 

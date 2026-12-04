@@ -10,7 +10,7 @@ Upgrade Ubuntu LTS release on Azure
 General advice
 ---------------
 
-Once you have decided to upgrade your system, the next question is how? There are two options depending on whether your system is setup/deployed with automation or whether it requires manual configuration.
+Once you have decided to upgrade your system, the next question is how? There are two options depending on whether your system is set up/deployed with automation or whether it requires manual configuration.
 
 For fully automated system deployments it is recommended to redeploy with new instances instead of upgrading from an older release.
 
@@ -71,7 +71,7 @@ A final prompt is provided before starting the upgrade. It gives information abo
 Restart services automatically
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Library upgrades may necessitate dependent service restarts. For certain releases, you will be asked whether services that need to be restarted should be restarted automatically. If you select "no" here, you will be asked about the services that you want to restart after each library upgrade.
+Library upgrades may necessitate dependent service restarts. For certain releases, you will be asked whether services that need to be restarted should be restarted automatically. If you select **no** here, you will be asked about the services that you want to restart after each library upgrade.
 
 .. image:: upgrade-ubuntu-lts-release-images/3_restart_services.png
    :align: center
@@ -89,7 +89,7 @@ Canonical modifies select configuration files in Azure images. As a result, you 
 Remove obsolete packages
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-An obsolete package is a package which is no longer available in any of the sources for apt. Usually it is safe and recommended to remove obsolete packages. But before doing so you'll be asked if you wish to remove them and you'll have the option to select from yes, no and more details.
+An obsolete package is a package which is no longer available in any of the sources for apt. Usually it is safe and recommended to remove obsolete packages. But before doing so you'll be asked if you wish to remove them and you'll have the option to select from **yes**, **no**, and **more details**.
 
 .. image:: upgrade-ubuntu-lts-release-images/5_remove_obsolete.png
    :align: center
@@ -98,7 +98,7 @@ An obsolete package is a package which is no longer available in any of the sour
 Restart to finish upgrade
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Finally, a restart will be necessary for some parts of the upgrade to be applied. If you select no, you can use ``/var/run/reboot-required.pkgs`` to check for the packages that need a reboot.
+Finally, a restart will be necessary for some parts of the upgrade to be applied. If you select **no**, you can use ``/var/run/reboot-required.pkgs`` to check for the packages that need a reboot.
 
 .. image:: upgrade-ubuntu-lts-release-images/6_finish_upgrade.png
    :align: center

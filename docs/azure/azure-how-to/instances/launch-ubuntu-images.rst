@@ -22,22 +22,16 @@ For details about URN structure, see :ref:`Offer, plan, and SKU naming on Azure 
 
 Azure CLI commands in this guide share some declared variables:
 
+- ``RESOURCE_GROUP_NAME``: The resource group where the VM will be created. This can be an existing resource group or one created as part of this guide.
+- ``LOCATION``: The Azure location for the VM. Valid locations can be listed with the ``az account list-locations --output table`` command.
+- ``VIRTUAL_MACHINE_NAME``: The identifier for the virtual machine.
+- ``UBUNTU_IMAGE_URN``: The Ubuntu image URN to launch. The value will change between commands as certain Azure features are only supported by specific Ubuntu image lines.
+
 .. code::
 
-    # The resource group to create the virtual machine in. This can either be
-    # an existing resource group, or one created as part of the guide.
     RESOURCE_GROUP_NAME="..."
-
-    # The Azure location to create the virtual machine in. Valid locations can
-    # be listed with the `az account list-locations --output table` command.
     LOCATION="..."
-
-    # The named identifier for the virtual machine.
     VIRTUAL_MACHINE_NAME="..."
-
-    # The Ubuntu image URN to launch. The value of this variable will change
-    # between commands as certain Azure features are only supported by specific
-    # Ubuntu image lines.
     UBUNTU_IMAGE_URN="..."
 
 Familiarity with `Azure Virtual Machine size and series naming`_ is also helpful, as some images can only be deployed

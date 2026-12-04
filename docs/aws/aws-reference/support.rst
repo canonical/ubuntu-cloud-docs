@@ -29,7 +29,7 @@ cloud deployments.
 
 To purchase phone support please reach out to aws@canonical.com.
 
-An Ubuntu Pro subscription also provides access to our `Knowledge Base`_ which is a repository of technical documentation, how-to-guides, and tutorials on Canonical products.
+An Ubuntu Pro subscription also provides access to our `Knowledge Base`_ which is a repository of technical documentation, how-to guides, and tutorials on Canonical products.
 Additionally, support contracts (i.e. Not self-service) provide access to `SLA-backed support`_.
 
 

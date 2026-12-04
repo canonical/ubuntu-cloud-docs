@@ -94,7 +94,7 @@ Choose the appropriate folder for your content. The folders within each project 
    ├── reference
    └── index.rst
 
-If your required category or subcategory is absent, create them using the instructions given below. Then add your content by creating a new page.
+If your required category or subcategory is absent, create it using the instructions given below. Then add your content by creating a new page.
 
 Create new categories (optional)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

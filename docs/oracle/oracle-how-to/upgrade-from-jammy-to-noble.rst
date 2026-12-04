@@ -10,7 +10,7 @@ Upgrade from Ubuntu 22.04 LTS (Jammy) to 24.04 LTS (Noble)
 General Advice
 ---------------
 
-Once you have decided to upgrade your system, the next question is how? There are two options depending on whether your system is setup/deployed with automation or whether it requires manual configuration.
+Once you have decided to upgrade your system, the next question is how? There are two options depending on whether your system is set up/deployed with automation or whether it requires manual configuration.
 
 For fully automated system deployments it is recommended to redeploy with new Noble instances instead of upgrading from Jammy.
 
