@@ -14,10 +14,10 @@ Classic using the `do-release-upgrade` command. Despite many differences between
 identical for both IBM VPC and IBM Classic.
 
 
-General Advice
+General advice
 ---------------
 
-Once you have decided to upgrade your system, the next question is how? There are two options depending on whether your system is set up/deployed with automation or whether it requires manual configuration.
+Choose one of two upgrade methods depending on whether your deployment is automated or requires manual configuration.
 
 For fully automated system deployments it is recommended to redeploy with new Noble instances instead of upgrading from Jammy.
 
@@ -68,7 +68,7 @@ Additional SSH daemon
 
 When upgrading in a session over SSH there is an inherent risk of losing access if something goes wrong with the SSH daemon. To mitigate this risk an additional SSH daemon is started on a different port as a backup.
 
-The prompt notifies you that an additional SSH daemon will be started and you can either continue or cancel the upgrade.
+The prompt notifies you that an additional SSH daemon will be started. You can then continue or cancel the upgrade.
 
 Type ``y`` and press Enter to continue.
 
@@ -79,13 +79,9 @@ Type ``y`` and press Enter to continue.
 Optional firewall configuration
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The new SSH daemon will be started on a different port (1022) and you'll be asked if you want to update the firewall
-configuration to allow connections on this port. At this point, if you need to make changes, open a new terminal and
-ssh back into the instance (on port 22) and update the firewall configuration to allow connections on port 1022.
-If you need to make changes, follow the iptables instructions provided in the prompt.
+The new SSH daemon will be started on a different port (1022) and you'll be asked whether to update the firewall configuration to allow connections on this port. If you need to make changes, open a new terminal and ssh back into the instance (on port 22) to update the firewall configuration, or follow the iptables instructions provided in the prompt.
 
-Once you have made the changes, or are certain that you do not need to make any changes, type ``y`` and press Enter to
-continue.
+Once you've made the necessary changes, type ``y`` and press Enter to continue.
 
 .. image:: ibm-upgrade-from-jammy-to-noble-images/2_optional_firewall_configuration.png
    :align: center
@@ -105,7 +101,7 @@ Type ``y`` and press enter to automatically update the ``sources.list`` entries.
 Start upgrade
 ~~~~~~~~~~~~~
 
-A final prompt is provided before starting the upgrade. It gives information about the number of changes and the estimated time to complete because once started, the upgrade process cannot be canceled. At this stage you can continue, cancel or see additional details.
+A final prompt appears before starting the upgrade, showing the number of changes and estimated completion time. Once started, the upgrade cannot be canceled. At this stage, you can continue, cancel, or see additional details.
 
 .. image:: ibm-upgrade-from-jammy-to-noble-images/4_start_upgrade.png
    :align: center
@@ -114,8 +110,7 @@ A final prompt is provided before starting the upgrade. It gives information abo
 Auto-remove obsolete packages
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-After the upgrade is complete, you'll be asked if you want to remove obsolete packages. This is a good practice to keep
-your system clean and free of unnecessary packages. 
+After upgrade completion, you'll be asked whether to remove obsolete packages. Removing them keeps your system clean and free of unnecessary packages. 
 
 Type ``y`` and press Enter to automatically remove obsolete packages.
 

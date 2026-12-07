@@ -54,7 +54,7 @@ Ubuntu Pro can be enabled on any Ubuntu instance running in IBM Cloud. After `se
 
 
 
-Canonical Support
+Canonical support
 -----------------
 
 Ubuntu instances on IBM Cloud can receive 24/7 `enterprise support <https://ubuntu.com/support>`__ from Canonical. In addition to Ubuntu Pro services, a support contract entitles you to:
@@ -64,11 +64,11 @@ Ubuntu instances on IBM Cloud can receive 24/7 `enterprise support <https://ubun
 - Bug-fix support
 - Phone and ticket communication channels
 
-Flexible options allow for you to receive coverage on just the packages you need. Find additional details on our `pricing <https://ubuntu.com/pricing/pro>`__ page and in our `service description <https://ubuntu.com/legal/ubuntu-pro-description#ubuntu-pro-description>`__.
+Flexible options let you choose coverage for just the packages you need. Find additional details on our `pricing <https://ubuntu.com/pricing/pro>`__ page and in our `service description <https://ubuntu.com/legal/ubuntu-pro-description#ubuntu-pro-description>`__.
 
 
 
-Community Support
+Community support
 -----------------
 
 Ad-hoc assistance can also be found on our community platforms like `AskUbuntu <https://askubuntu.com/>`__ and `Matrix <https://ubuntu.com/project/docs/community/contributors/matrix/onboarding/#matrix-onboarding>`__.
