@@ -23,7 +23,7 @@ You can find the latest three image builds using either the web console or the C
 
     .. group-tab:: Web console
 
-      While creating an instance using :guilabel:`Compute` > :guilabel:`Instances` > :guilabel:`Create instance`, under *Image and shape* select :guilabel:`Change image` > :guilabel:`Ubuntu`. From the displayed list, select your desired LTS release and variant (full or minimal). Then use the drop-down to select one of the three builds available for it.
+      While creating an instance using **Compute** > **Instances** > **Create instance**, under **Image and shape** select **Change image** > **Ubuntu**. From the displayed list, select your desired LTS release and variant (full or minimal). Then use the drop-down to select one of the three builds available for it.
 
       .. image:: find-ubuntu-images-images/1_latest_ubuntu_image.png
     
@@ -152,7 +152,7 @@ With the region / image specific OCID, you can create an instance either through
 
     .. group-tab:: Web console
 
-      While creating an instance using :guilabel:`Compute` > :guilabel:`Instances` > :guilabel:`Create instance`, under *Image and shape* select :guilabel:`Change image` > :guilabel:`My images`. Then choose :guilabel:`Image OCID` as the image source and enter the OCID (obtained above) before launching the instance.
+      While creating an instance using **Compute** > **Instances** > **Create instance**, under **Image and shape** select **Change image** > **My images**. Then choose **Image OCID** as the image source and enter the OCID (obtained above) before launching the instance.
 
       .. image:: find-ubuntu-images-images/2_older_ubuntu_image.png
 

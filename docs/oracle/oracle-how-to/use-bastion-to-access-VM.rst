@@ -35,9 +35,9 @@ You can create the policy using the console or the CLI.
 
     .. group-tab:: Using console
 
-        Go to :guilabel:`Identity & Security` > :guilabel:`Identity` > :guilabel:`Policies` and select the compartment where you want to create the policy (or root if you want to create a policy for the whole tenancy).
+        Go to **Identity & Security** > **Identity** > **Policies** and select the compartment where you want to create the policy (or root if you want to create a policy for the whole tenancy).
         
-        Select :guilabel:`create policy` and provide a name and description. In the *Policy Builder* section, enable :guilabel:`Show manual editor` and paste your policy statements (as from the example in the Oracle Cloud documentation).
+        Select **create policy** and provide a name and description. In the **Policy Builder** section, enable **Show manual editor** and paste your policy statements (as from the example in the Oracle Cloud documentation).
 
         .. image:: use-bastion-to-access-VM-images/1_create_policy.png
             :align: center
@@ -98,7 +98,7 @@ You can enable the bastion plugin on your VM using either the console or the CLI
 
     .. group-tab:: Using console
 
-        Go to your instance, navigate to the *Oracle Cloud Agent* tab and enable the Bastion plugin (it is disabled by default):
+        Go to your instance, navigate to the **Oracle Cloud Agent** tab and enable the Bastion plugin (it is disabled by default):
 
         .. image:: use-bastion-to-access-VM-images/2_enable_bastion_plugin.png       
     
@@ -125,7 +125,7 @@ You can enable the bastion plugin on your VM using either the console or the CLI
                 --agent-config file://./enable-bastion.json
 
 
-Even though enabled, the status will initially show up as *Stopped*. It might take up to 10 minutes for the plugin to start running in the VM. Wait until the status changes to *Running* before proceeding.
+Even though enabled, the status will initially show up as **Stopped**. It might take up to 10 minutes for the plugin to start running in the VM. Wait until the status changes to **Running** before proceeding.
 
 
 Create a bastion
@@ -149,7 +149,7 @@ You can create the bastion using either the console or the CLI.
 
     .. group-tab:: Using console
 
-        Go to :guilabel:`Identity & Security` > :guilabel:`Bastion` and select :guilabel:`Create bastion`. Provide a name and select the VCN and subnet where the bastion should be created.
+        Go to **Identity & Security** > **Bastion** and select **Create bastion**. Provide a name and select the VCN and subnet where the bastion should be created.
 
         Under ``CIDR block allowlist``, specify the network address range from which you want to provide access to your bastion. For instance, you can restrict the bastion access to only valid IP addresses that your ISP assigns to you, so that it would be accessible only from your network. Note that currently, only IPv4 ranges are allowed.
 
@@ -194,7 +194,7 @@ Once the bastion goes into an *Active* state, you can create a session using eit
 
     .. group-tab:: Using console
 
-        Select your bastion and choose :guilabel:`Create session`. Fill in the details:
+        Select your bastion and choose **Create session**. Fill in the details:
 
         * Session type: managed SSH session
         * Session name: any name of your choice
@@ -236,7 +236,7 @@ You can access the VM using either the console or the CLI.
 
     .. group-tab:: Using console
 
-        When the session is created, use the *Copy SSH command* from the 3 dots menu to get a command similar to:
+        When the session is created, use the **Copy SSH command** from the 3 dots menu to get a command similar to:
 
         .. code::
 

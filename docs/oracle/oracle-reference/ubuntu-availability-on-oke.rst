@@ -3,8 +3,10 @@
 
 .. _ubuntu-availability-on-oke:
 
-Ubuntu Availability on OKE
+Ubuntu availability on OKE
 ==========================
+
+This page explains how to request access to Ubuntu OKE images and lists the available releases and Kubernetes versions.
 
 .. include:: ../../reuse/OKE-nodes.txt
    :start-after: Start: Get Ubuntu image access

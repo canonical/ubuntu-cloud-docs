@@ -23,7 +23,7 @@ Deploy Ubuntu OKE nodes using Terraform
 Deploy an OKE cluster using Terraform
 --------------------------------------
 
-Before getting started, note the architecture of the image you have selected, either ``AMD64`` or ``ARM64``, as you want to ensure that nodes are launched with the correct instance shapes.
+Note the selected image's architecture (``AMD64`` or ``ARM64``) and choose compatible instance shapes.
 
 For this guide we'll use our `GitHub example repository <terraform-example-repo_>`_ as a base. It contains all of the HCL to launch the networking, cluster and nodes using the `OCI Terraform Provider <gh-oci-terraform-provider_>`_ and `OKE Terraform Module <gh-oke-terraform-module_>`_. 
 
@@ -96,7 +96,7 @@ Most of the values for the ``terraform.tfvars`` can be found in your ``~/.oci/co
 
 .. note:: 
     
-    To be clear, you `cannot use any` Ubuntu ``image_id``, but only Ubuntu OKE specific images that have been listed from the CLI or images that you can find through the ``oci_core_images`` Terraform API. If you do find them through the Terraform API, they must be specifically denoted as Ubuntu OKE.
+    Use only Ubuntu OKE-specific images listed by the CLI or returned by the ``oci_core_images`` Terraform API. The API must identify them as Ubuntu OKE images.
 
 After configuring your ``terraform.tfvars``, deploy a cluster using:
 
@@ -104,7 +104,7 @@ After configuring your ``terraform.tfvars``, deploy a cluster using:
    
     terraform apply
 
-Terraform will then provide a permission prompt for creating all the required OKE cluster resources:
+Terraform will prompt you to approve creation of the required OKE cluster resources:
 
 .. code:: console
 
@@ -126,7 +126,7 @@ Terraform will then provide a permission prompt for creating all the required OK
       Enter a value:  yes
 
 
-After agreeing, the required cluster resources will be created, but by default you will not have access to the cluster. The Terraform example does provide the cluster's ``kubeconfig`` via an ``output`` though. The following command will create the ``~/.kube/`` directory and write the ``kubeconfig`` to ``~/.kube/config``.
+After you approve the plan, Terraform creates the cluster resources. The example outputs the cluster's ``kubeconfig``, which you can save to ``~/.kube/config`` to access the cluster. The following commands create ``~/.kube/`` and write the kubeconfig there.
 
 .. code:: bash
     
