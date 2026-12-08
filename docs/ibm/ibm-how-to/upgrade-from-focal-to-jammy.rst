@@ -15,10 +15,10 @@ identical for both IBM VPC and IBM Classic.
 
 For the next upgrade step, see :ref:`Upgrade from Jammy to Noble on IBM Cloud <upgrade-from-jammy-to-noble>`.
 
-General Advice
+General advice
 ---------------
 
-Once you have decided to upgrade your system, the next question is how? There are two options depending on whether your system is set up/deployed with automation or whether it requires manual configuration.
+Choose one of two upgrade methods depending on whether your deployment is automated or requires manual configuration.
 
 For fully automated system deployments it is recommended to redeploy with new Jammy instances instead of upgrading from Focal.
 
@@ -54,7 +54,7 @@ Additional SSH daemon
 
 When upgrading in a session over SSH there is an inherent risk of losing access if something goes wrong with the SSH daemon. To mitigate this risk an additional SSH daemon is started on a different port as a backup.
 
-The prompt notifies you that an additional SSH daemon will be started and you can either continue or cancel the upgrade.
+The prompt notifies you that an additional SSH daemon will be started. You can then continue or cancel the upgrade.
 
 .. image:: ibm-upgrade-from-focal-to-jammy-images/0_additional_ssh_daemon.png
    :align: center
@@ -70,7 +70,7 @@ Since the IBM VPC Focal image is configured to use internal mirrors by default, 
 
 Start upgrade
 ~~~~~~~~~~~~~
-A final prompt is provided before starting the upgrade. It gives information about the number of changes and the estimated time to complete because once started, the upgrade process cannot be canceled. At this stage you can continue, cancel or see additional details.
+A final prompt appears before starting the upgrade, showing the number of changes and estimated completion time. Once started, the upgrade cannot be canceled. At this stage, you can continue, cancel, or see additional details.
 
 .. image:: ibm-upgrade-from-focal-to-jammy-images/2_start_upgrade.png
    :align: center
@@ -79,7 +79,7 @@ A final prompt is provided before starting the upgrade. It gives information abo
 Restart services automatically
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-During the upgrade of certain libraries, some services have to be restarted. You have the option of allowing the services to be restarted automatically during the upgrade. If you select 'no' here, you'll be asked about the services that you want to restart after each library upgrade. 
+During the upgrade of certain libraries, some services have to be restarted. You have the option of allowing the services to be restarted automatically during the upgrade. If you select 'no', you'll be asked which services to restart after each library upgrade. 
 
 .. image:: ibm-upgrade-from-focal-to-jammy-images/3_restart_services.png
    :align: center

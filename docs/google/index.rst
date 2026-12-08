@@ -6,13 +6,12 @@
 Ubuntu on GCP
 =============
 
-**Ubuntu on Google Cloud Platform (GCP) is a set of customized Ubuntu images** that allow easy access 
-to a wide range of products and services - offered by both Google Cloud and Canonical. These images 
+**Ubuntu on Google Cloud Platform (GCP)** is a set of customized Ubuntu images that allow easy access 
+to a wide range of products and services from both Google Cloud and Canonical. These images 
 have an optimized kernel that boots faster, has a smaller footprint and includes GCP-specific drivers.
 
-**These images provide a foundation for deploying cloud-based software solutions,** specifically
-for software built on Ubuntu and running on Google cloud. They focus on providing the optimal tools 
-and features needed to run specific workloads.
+**These images provide a foundation for deploying cloud-based software solutions** built on Ubuntu and running on Google Cloud. They focus on providing the optimal tools 
+and features for your specific workloads.
 
 .. include:: ../reuse/common-intro.txt
    :start-after: Start: Product need and user
