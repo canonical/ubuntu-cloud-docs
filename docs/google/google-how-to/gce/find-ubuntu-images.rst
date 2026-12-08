@@ -7,14 +7,14 @@
 Find Ubuntu images on GCE
 =========================
 
-On your Google Cloud console, you can find the latest Ubuntu images by selecting ``Ubuntu`` as the Operating System under :guilabel:`Compute Engine` > :guilabel:`VM instances`> :guilabel:`CREATE INSTANCE` > :guilabel:`Boot disk` > :guilabel:`CHANGE`. 
+On your Google Cloud console, you can find the latest Ubuntu images by selecting ``Ubuntu`` as the Operating System under **Compute Engine** > **VM instances** > **CREATE INSTANCE** > **Boot disk** > **CHANGE**. 
 
 
 For a programmatic method, you can use the gcloud command:
 
 .. code::
 
-  gcloud compute images list --filter ubuntu-os
+  gcloud compute images list --filter="ubuntu-os"
 
 Daily, untested images are found under the ``ubuntu-os-cloud-devel`` project:
 

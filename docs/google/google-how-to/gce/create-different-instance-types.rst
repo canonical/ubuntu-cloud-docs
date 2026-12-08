@@ -15,9 +15,9 @@ The procedure for creating different instance types on GCP basically boils down 
 Create an Ubuntu LTS instance
 -----------------------------
 
-On your Google Cloud console, while creating a new instance from :guilabel:`Compute Engine` > :guilabel:`VM instances`> :guilabel:`CREATE INSTANCE`:
+On your Google Cloud console, while creating a new instance from **Compute Engine** > **VM instances** > **CREATE INSTANCE**:
 
-* in the :guilabel:`OS and storage` tab, select ``Ubuntu`` and ``Ubuntu 24.04 LTS`` in :guilabel:`Operating system and storage` > :guilabel:`CHANGE` > :guilabel:`Operating system` and :guilabel:`Version`
+* in the **OS and storage** tab, select ``Ubuntu`` and ``Ubuntu 24.04 LTS`` in **Operating system and storage** > **CHANGE** > **Operating system** and **Version**
 
 
 .. _create-pro-on-gcp:
@@ -25,9 +25,9 @@ On your Google Cloud console, while creating a new instance from :guilabel:`Comp
 Create an Ubuntu Pro instance
 -----------------------------
 
-On your Google Cloud console, while creating a new instance from :guilabel:`Compute Engine` > :guilabel:`VM instances`> :guilabel:`CREATE INSTANCE`:
+On your Google Cloud console, while creating a new instance from **Compute Engine** > **VM instances** > **CREATE INSTANCE**:
 
-* in the :guilabel:`OS and storage` tab, select ``Ubuntu Pro`` and ``Ubuntu 24.04 LTS Pro Server`` in :guilabel:`Operating system and storage` > :guilabel:`CHANGE` > :guilabel:`Operating system` and :guilabel:`Version`
+* in the **OS and storage** tab, select ``Ubuntu Pro`` and ``Ubuntu 24.04 LTS Pro Server`` in **Operating system and storage** > **CHANGE** > **Operating system** and **Version**
 
 Once the instance is up, ssh into it and run
 
@@ -43,9 +43,9 @@ to check that ``livepatch``, ``esm-apps`` and ``esm-infra`` are enabled.
 Create an Ubuntu Pro FIPS instance
 ----------------------------------
 
-On your Google Cloud console, while creating a new instance from :guilabel:`Compute Engine` > :guilabel:`VM instances`> :guilabel:`CREATE INSTANCE`:
+On your Google Cloud console, while creating a new instance from **Compute Engine** > **VM instances** > **CREATE INSTANCE**:
 
-* in the :guilabel:`OS and storage` tab, select ``Ubuntu Pro`` and ``Ubuntu 20.04 LTS Pro FIPS Updates Server`` in :guilabel:`Operating system and storage` > :guilabel:`CHANGE` > :guilabel:`Operating system` and :guilabel:`Version`
+* in the **OS and storage** tab, select ``Ubuntu Pro`` and ``Ubuntu 20.04 LTS Pro FIPS Updates Server`` in **Operating system and storage** > **CHANGE** > **Operating system** and **Version**
 
 Once the instance is up, ssh into it and run
 
@@ -67,10 +67,10 @@ It should show you a long list of packages with ``fips`` in the name or version.
 Create an ARM-based instance
 ----------------------------
 
-On your Google Cloud console, while creating a new instance from :guilabel:`Compute Engine` > :guilabel:`VM instances`> :guilabel:`CREATE INSTANCE`:
+On your Google Cloud console, while creating a new instance from **Compute Engine** > **VM instances** > **CREATE INSTANCE**:
 
-* choose the ARM CPU platform ``T2A`` in :guilabel:`Machine configuration` > :guilabel:`Series`
-* choose an ARM compatible OS and version, say ``Ubuntu`` and ``Ubuntu 24.04 LTS Minimal`` in :guilabel:`OS and storage` > :guilabel:`Operating system and storage` > :guilabel:`CHANGE` > :guilabel:`Operating system` and :guilabel:`Version` 
+* Choose the ARM CPU platform T2A in **Machine configuration** > **Series**.
+* Choose an ARM compatible OS and version, say Ubuntu and Ubuntu 24.04 LTS Minimal in **OS and storage** > **Operating system and storage** > **CHANGE** > **Operating system** and **Version**. 
 
 
 .. _create-amd-sev-conf-compute-on-gcp:
@@ -78,9 +78,9 @@ On your Google Cloud console, while creating a new instance from :guilabel:`Comp
 Create an AMD SEV based confidential computing VM 
 --------------------------------------------------
 
-On your Google Cloud console, while creating a new instance from :guilabel:`Compute Engine` > :guilabel:`VM instances`> :guilabel:`CREATE INSTANCE`:
+On your Google Cloud console, while creating a new instance from **Compute Engine** > **VM instances** > **CREATE INSTANCE**:
 
-* In the :guilabel:`Security` section, select :guilabel:`Confidential VM service` > :guilabel:`ENABLE`
+* In the **Security** section, select **Confidential VM service** > **ENABLE**.
 
 Choose one of ``AMD SEV`` or ``AMD SEV-SNP`` in the service type and confirm the selection. The latest compatible Ubuntu LTS image will be selected automatically.
 
@@ -91,9 +91,9 @@ Choose one of ``AMD SEV`` or ``AMD SEV-SNP`` in the service type and confirm the
 Create an Intel® TDX based confidential computing VM 
 -----------------------------------------------------
 
-On your Google Cloud console, while creating a new instance from :guilabel:`Compute Engine` > :guilabel:`VM instances`> :guilabel:`CREATE INSTANCE`:
+On your Google Cloud console, while creating a new instance from **Compute Engine** > **VM instances** > **CREATE INSTANCE**:
 
-* In the :guilabel:`Security` section, select :guilabel:`Confidential VM service` > :guilabel:`ENABLE`
+* In the **Security** section, select **Confidential VM service** > **ENABLE**.
 
 Choose one of ``Intel TDX`` in the service type and confirm the selection. The latest compatible Ubuntu LTS image will be selected automatically.
 
@@ -119,11 +119,11 @@ where:
 Create an Accelerator (GPU) instance
 ------------------------------------
 
-On your Google Cloud console, while creating a new instance from :guilabel:`Compute Engine` > :guilabel:`VM instances` > :guilabel:`CREATE INSTANCE`:
+On your Google Cloud console, while creating a new instance from **Compute Engine** > **VM instances** > **CREATE INSTANCE**:
 
-* select a GPU type and the number of GPUs that match your workload in :guilabel:`GPUs` tab
-* select a machine type that matches your vCPUs and memory needs, or choose :guilabel:`Custom` to set them manually
-* go to :guilabel:`OS and storage` > :guilabel:`Change`, then in :guilabel:`Public images` select the **Ubuntu Accelerator Optimized** operating system and choose an image such as ``Ubuntu 24.04 LTS NVIDIA 580``
+* Select a GPU type and the number of GPUs that match your workload in the **GPUs** tab.
+* Select a machine type that matches your vCPUs and memory needs, or choose **Custom** to set them manually.
+* Go to **OS and storage** > **Change**, then in **Public images** select the **Ubuntu Accelerator Optimized** operating system and choose an image such as ``Ubuntu 24.04 LTS NVIDIA 580``.
 
 Optionally, you can also use the Google Cloud CLI to create a GPU-enabled VM. Use the ``instances create`` command with the ``--accelerator`` flag and a compatible machine type.
 

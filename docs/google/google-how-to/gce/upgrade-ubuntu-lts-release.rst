@@ -10,7 +10,7 @@ Upgrade Ubuntu LTS release on GCE
 General advice
 ---------------
 
-Once you have decided to upgrade your system, the next question is how? There are two options depending on whether your system is set up/deployed with automation or whether it requires manual configuration.
+Choose one of two upgrade methods depending on whether your deployment is automated or requires manual configuration.
 
 For fully automated system deployments it is recommended to redeploy with new instances instead of upgrading from an older release.
 

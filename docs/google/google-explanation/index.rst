@@ -6,7 +6,7 @@
 Explanation
 ===========
 
-If you have questions about our offerings on Google Cloud, about Google's 'guest agents' on Ubuntu, about the security features available, about how our images are tested, or if you are wondering about the lifetime of any image, then this is the place to look.
+This section covers Ubuntu on GCP offerings, Google's guest agents, security features, image testing, and image retention policies.
 
 .. toctree::
    :maxdepth: 1
