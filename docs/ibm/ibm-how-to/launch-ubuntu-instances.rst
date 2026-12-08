@@ -7,7 +7,7 @@
 Launch an Ubuntu VSI on IBM Cloud
 =================================
 
-To launch a Virtual Server Instance (VSI) with Ubuntu on IBM Cloud, you can use either the IBM Cloud web console or the CLI. 
+To launch a Virtual Server Instance (VSI) with Ubuntu on IBM Cloud, use either the IBM Cloud web console or the CLI. 
 
 .. note::
    
@@ -20,19 +20,19 @@ Using the web console
 ---------------------
 On the IBM Cloud web console:
 
-* Go to :guilabel:`VPC Infrastructure` > :guilabel:`Compute`> :guilabel:`Virtual server instances`>, and select :guilabel:`Create +` to open the virtual server creation form.  
+* Go to **VPC Infrastructure** > **Compute** > **Virtual Server Instances**, and select **Create +** to open the virtual server creation form.
 * Enter a unique name for your VSI in the `Name` field.
-* Under the image section, go to :guilabel:`Change image` > :guilabel:`Stock Images` and search for "Ubuntu" in the search bar to select the Ubuntu OS of your preference.
+* Under the image section, go to **Change image** > **Stock Images** and search for "Ubuntu" in the search bar to select your preferred Ubuntu OS.
 * Choose the desired profile for your VSI under the `Profile` section.
-* Select an existing ssh key or create a new one using :guilabel:`Add SSH key`.
-* Customize any other settings as needed and select :guilabel:`Create virtual server` to launch your VSI.
+* Select an existing SSH key or create a new one using **Add SSH key**.
+* Customize any other settings as needed and select **Create virtual server** to launch your VSI.
 
 Using the CLI
 -------------
 
 Install and configure the CLI
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-To install the CLI, follow the `IBM instructions for installing CLI`_. Once installed, authenticate with your IBM Cloud account, by running:
+To install the CLI, follow the `IBM instructions for installing CLI`_. Once installed, authenticate with your IBM Cloud account by running:
 
 .. code-block:: bash
 
@@ -65,10 +65,10 @@ Use :ref:`Find Ubuntu images <find-ubuntu-images>` to find an appropriate Ubuntu
 Choose a zone and region
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-When creating a VSI, you'll need to specify a region and zone for the VSI to be created in. For a list of available regions and zones, refer to `IBM's documentation about regions`_.
+When creating a VSI, specify a region and zone for the VSI to be created in. For a list of available regions and zones, refer to `IBM's documentation about regions`_.
 
 
-Set the region (e.g. us-south):
+Set the region (such as us-south):
 
 .. code-block:: bash
 
@@ -113,7 +113,7 @@ An example command with the image ID for Ubuntu 24.04 LTS (and other IDs hidden)
 The command initiates the creation of your VSI and may take a few minutes to complete.
 
 
-Access Your VSI
+Access your VSI
 ~~~~~~~~~~~~~~~
 
 After the instance is provisioned, access it via SSH:
@@ -125,7 +125,7 @@ After the instance is provisioned, access it via SSH:
 where `<Instance-Public-IP>` is the public IP address of your new VSI.
 
 
-Terminate Your VSI
+Terminate your VSI
 ~~~~~~~~~~~~~~~~~~
 
 When you are finished with your VSI, you can terminate it using:
