@@ -7,7 +7,7 @@
 Upgrade from Ubuntu 22.04 LTS (Jammy) to 24.04 LTS (Noble)
 ==========================================================
 
-This guide explains how to upgrade an Oracle Cloud instance and what to expect during the process.
+This guide describes the process of upgrading an Oracle Cloud instance from Ubuntu 22.04 LTS (Jammy) to Ubuntu 24.04 LTS (Noble) and what to expect during the upgrade.
 
 General advice
 ---------------
