@@ -6,7 +6,7 @@
 Upgrade from Ubuntu 20.04 LTS (Focal) to 22.04 LTS (Jammy)
 ==========================================================
 
-This guide explains how to upgrade an Oracle Cloud instance and what to expect during the process.
+This guide describes the process of upgrading an Oracle Cloud instance from Ubuntu 20.04 LTS (Focal) to Ubuntu 22.04 LTS (Jammy) and what to expect during the upgrade.
 
 General advice
 ---------------
