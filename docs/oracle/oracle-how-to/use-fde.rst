@@ -26,24 +26,24 @@ You'll need:
 Create an instance with personalized FDE
 ----------------------------------------
 
-While creating a new instance using :guilabel:`Compute` > :guilabel:`Instances` > :guilabel:`Create instance`, under *Image and shape* select :guilabel:`Change image` > :guilabel:`Ubuntu`. Then choose the desired Ubuntu release and image build.
+While creating a new instance using **Compute** > **Instances** > **Create instance**, under **Image and shape** select **Change image** > **Ubuntu**. Then choose the desired Ubuntu release and image build.
 
-An Oracle managed key is used by default to encrypt the boot volume. To use your own key, under the advanced options in *Boot volume* select :guilabel:`Encrypt this volume with a key that you manage` and follow the instructions described in Oracle's documentation about `using your own keys`_.
+An Oracle managed key is used by default to encrypt the boot volume. To use your own key, under the advanced options in **Boot volume** select **Encrypt this volume with a key that you manage** and follow the instructions described in Oracle's documentation about `using your own keys`_.
 
 .. image:: use-fde-images/1_own_key_encryption.png
 
 
-Additionally, if you enable :guilabel:`Use in-transit encryption`, the data moving between the instance and the block volume will also be encrypted.
+Additionally, if you enable **Use in-transit encryption**, the data moving between the instance and the block volume will also be encrypted.
 
 
 Change the encryption key (optional)
 ------------------------------------
 
-The encryption key for a boot volume can also be changed after it has been created. To do that navigate to the instance details page and under *Resources*, select :guilabel:`Boot volume`. From the list of available boot volumes, browse to the details of the one that you want to modify. It should look similar to:
+The encryption key for a boot volume can also be changed after it has been created. To do that navigate to the instance details page and under **Resources**, select **Boot volume**. From the list of available boot volumes, browse to the details of the one that you want to modify. It should look similar to:
 
 .. image:: use-fde-images/2_boot_volume_details.png
 
-Locate *Encryption key*, select :guilabel:`Edit` or :guilabel:`Assign` (the label depends on whether a key is already assigned to the volume or not) and put in the details for the new key.
+Locate **Encryption key**, select **Edit** or **Assign** (the label depends on whether a key is already assigned to the volume or not) and put in the details for the new key.
 
 For more options on how to do this, refer to Oracle's documentation for `editing a block volume's key`_.
 

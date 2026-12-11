@@ -22,7 +22,7 @@ Deploy Ubuntu OKE nodes using CLI
 Deploy an OKE cluster using CLI
 -------------------------------
 
-Before getting started, note the architecture of the image you have selected, either ``AMD64`` or ``ARM64``, as you want to ensure that nodes are launched with the correct instance shapes.
+Note the selected image's architecture (``AMD64`` or ``ARM64``) and choose compatible instance shapes.
 
 Deploying an OKE cluster with Ubuntu images using the ``oci`` CLI involves three main steps:
 
@@ -30,7 +30,7 @@ Deploying an OKE cluster with Ubuntu images using the ``oci`` CLI involves three
 * Create the OKE cluster.
 * Create a `managed node pool <cli-managed-nodes_>`_ or `self-managed nodes <cli-self-managed-nodes_>`_ with Ubuntu images.
 
-The following sections provide a general guide for each of the steps outlined above. For a full working example, please refer to our `GitHub example repository <cli-example-repo_>`_.
+The following sections provide a general guide for each of the steps outlined above. For a complete example, see the `GitHub example repository <cli-example-repo_>`_.
 
 If you already have a cluster, you can skip directly to `creating a managed node pool <cli-managed-nodes_>`_ or `creating self-managed nodes <cli-self-managed-nodes_>`_.
 
@@ -38,9 +38,9 @@ If you already have a cluster, you can skip directly to `creating a managed node
 Create network resources
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-Before you can create and deploy an OKE cluster, you need to create the necessary network resources. This includes a Virtual Cloud Network (VCN), subnets, internet gateway, route table, and more. For a complete guide on how to set up the network resources, refer to the Oracle documentation on `cluster networking <cluster-networking_>`_.
+Before deploying an OKE cluster, set up the required network resources, including a Virtual Cloud Network (VCN), subnets, an internet gateway, and a route table. See Oracle's `cluster networking <cluster-networking_>`_ documentation for setup instructions.
 
-Setting up a VCN typically requires (this is not an exhaustive list):
+A typical VCN setup includes:
 
 * A CIDR block (range of IP addresses) for the cluster nodes.
 * An internet gateway (if using public subnets).
@@ -60,7 +60,7 @@ To create a VCN using the ``oci`` CLI, use:
   
 Replace the placeholders with your own values.
 
-The next step is to create an internet gateway, a NAT gateway and/or a service gateway. To determine which of them are needed for your cluster, refer to the same Oracle documentation on `cluster networking <cluster-networking_>`_.
+Depending on your network setup, you may need an internet gateway, a NAT gateway, a service gateway, or a combination of these. See Oracle's `cluster networking <cluster-networking_>`_ documentation to determine which gateways your cluster requires.
       
 .. code:: bash
   
@@ -70,7 +70,7 @@ The next step is to create an internet gateway, a NAT gateway and/or a service g
     --vcn-id <vcn-id> \
     --is-enabled true
 
-Next up, refer to the Oracle documentation for `security lists`_ for information on creating security rules for the nodes, control plane, and service load balancer. You can create a security list using:
+See the Oracle documentation for `security lists`_ to learn how to define rules for the nodes, control plane, and service load balancer. To create a security list, run:
 
 .. code:: bash
   
@@ -125,7 +125,7 @@ Create the OKE cluster using:
       --service-lb-subnet-ids "[<service-lb-subnet-ocid>]"
       ...
       
-Once the cluster is created, you can create a kubeconfig file to access the cluster through ``kubectl``. Generate the kubeconfig file using:
+After creating the cluster, generate a kubeconfig file to access it with ``kubectl``:
 
 .. code:: bash
   
@@ -140,9 +140,9 @@ Once the cluster is created, you can create a kubeconfig file to access the clus
 Create a managed node pool of Ubuntu OKE nodes
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Managed nodes are node instances whose lifecycle is managed by the OKE service. 
+The lifecycle of a managed node instance is managed by the OKE service.
       
-To create a managed node, start by copying the following `cloud-init` script into a file called ``user-data.yaml``.
+To create a managed node pool, copy the following `cloud-init` script into a file called ``user-data.yaml``.
       
 .. code:: yaml
 
@@ -151,7 +151,7 @@ To create a managed node, start by copying the following `cloud-init` script int
     runcmd:
       - oke bootstrap
 
-Then create a placement configuration file to specify where in Oracle Cloud the managed node pool should be created and save the file as ``placement-config.json``.
+Next, create a placement configuration file named ``placement-config.json`` to specify where to deploy the managed node pool:
 
 .. code:: json 
 
@@ -183,7 +183,7 @@ To view the node pool status, use ``kubectl`` with the previously created ``kube
 
   kubectl get nodes --kubeconfig <config-path> --watch
 
-All the nodes should show *STATUS* as *Ready* once everything is running as expected.  
+Once the nodes are running, ``kubectl get nodes`` should show ``Ready`` in the ``STATUS`` column.
 
 
 .. _cli-self-managed-nodes:
@@ -193,7 +193,7 @@ Create self-managed Ubuntu OKE nodes
 
 The following instructions assume that you have configured the domain, dynamic group, and policy as mentioned in the `prerequisites <Prerequisites_>`_. If you have not done this, refer to the Oracle documentation for `working with self-managed nodes`_
 
-The self-managed nodes will need a custom `cloud-init` script which needs some specific values, namely a Kubernetes certificate from the OKE cluster and the Kubernetes API private endpoint.
+Self-managed nodes require a custom `cloud-init` script that includes the OKE cluster's Kubernetes certificate and the Kubernetes API's private endpoint.
 
 Obtain the Kubernetes certificate for the current context using:
 
@@ -207,7 +207,7 @@ Then obtain the Kubernetes API private endpoint using:
 
    oci ce cluster get --cluster-id <cluster-id> | jq -r '.data.endpoints.private-endpoint' | cut -d ":" -f1
 
-Use these obtained values (``certificate-data`` and ``private-endpoint``) below and save it as ``user-data.yaml``.
+Use these values (``certificate-data`` and ``private-endpoint``) in the script below and save it as ``user-data.yaml``.
 
 .. code:: yaml
 
@@ -224,7 +224,7 @@ Use these obtained values (``certificate-data`` and ``private-endpoint``) below 
      permissions: '0644'
      content: <certificate-data>
 
-Next, create a self-managed instance with the ``user-data.yaml`` just created. The value for ``subnet-id`` should correspond with the subnet used for the nodes in your OKE cluster.
+Next, launch a self-managed instance using the ``user-data.yaml`` file you created. Set ``--subnet-id`` to the subnet used by the OKE cluster's nodes.
     
 .. code:: bash
 
@@ -239,13 +239,13 @@ Next, create a self-managed instance with the ``user-data.yaml`` just created. T
 
 Since this command creates a single instance (node), you can rerun it multiple times to create the desired number of nodes.
 
-You can poll the status of the self-managed nodes using:
+You can monitor the status of the self-managed nodes using:
 
 .. code:: bash
 
   kubectl get nodes --kubeconfig <config-path> --watch
 
-Your self-managed node is ready to accept pods when its `STATUS` is `Ready`, indicating that everything is running as expected.
+The node is ready to accept pods when its status is ``Ready``.
 
 .. include:: ../../reuse/OKE-nodes.txt
    :start-after: Start: References and links

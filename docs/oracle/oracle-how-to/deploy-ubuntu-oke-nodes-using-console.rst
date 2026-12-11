@@ -30,7 +30,7 @@ Create an OKE cluster using Oracle Cloud Console
 
 To create an OKE cluster from the Oracle Cloud Console:
 
-In the Oracle Cloud Console, search for **Kubernetes Clusters (OKE)**, and then select :guilabel:`Create cluster`. You'll see two options:
+In the Oracle Cloud Console, search for **Kubernetes Clusters (OKE)**, and then select **Create cluster**. You'll see two options:
 
 - **Quick create**: Creates a new cluster and all required network resources automatically (VCN, gateways, subnets, node pool, etc.). It is recommended for new environments.
 - **Custom create**: Lets you use existing network resources and allows you to customize the setup. Choose this if you need to integrate with existing VCNs or have specific network requirements.
@@ -51,7 +51,7 @@ On selecting **Quick create** which is used in this example, you'll be prompted 
 .. image:: deploy-ubuntu-oke-nodes/oke-info1.png
     :alt: OKE cluster options overview
 
-- **Shape and image**: select the compute shape (OCPUs, memory) for your nodes. Then, to use Ubuntu, select :guilabel:`Change image` and choose your required image based on the architecture, Ubuntu suite, and Kubernetes version.
+- **Shape and image**: select the compute shape (OCPUs, memory) for your nodes. Then, to use Ubuntu, select **Change image** and choose your required image based on the architecture, Ubuntu suite, and Kubernetes version.
 
 .. image:: deploy-ubuntu-oke-nodes/oke-info2.png
     :alt: Select Ubuntu image
@@ -61,7 +61,7 @@ On selecting **Quick create** which is used in this example, you'll be prompted 
 
 - **Node count**: Set the node count to zero and proceed.
 
-After reviewing your configuration, select :guilabel:`Create cluster` to create the cluster. 
+After reviewing your configuration, select **Create cluster** to create the cluster.
 
 
 Add nodes to an existing OKE cluster

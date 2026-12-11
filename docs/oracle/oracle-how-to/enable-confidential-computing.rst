@@ -106,19 +106,19 @@ You'll need:
 Create a VM instance with confidential computing
 -------------------------------------------------
 
-While creating a new instance using :guilabel:`Compute` > :guilabel:`Instances` > :guilabel:`Create instance`, under *Image and shape* select :guilabel:`Change image` > :guilabel:`Ubuntu`. Then choose the desired Ubuntu release and image build that is marked to support the security feature *Confidential computing*.
+While creating a new instance using **Compute** > **Instances** > **Create instance**, under **Image and shape** select **Change image** > **Ubuntu**. Then choose the desired Ubuntu release and image build that is marked to support the security feature *Confidential computing*.
 
 Example Ubuntu 24.04 LTS images that support confidential computing:
 
 .. image:: enable-confidential-computing/1_ubuntu_images.png
 
-Additionally, under *Image and shape*, select :guilabel:`Change shape` and select a shape that is marked to support *Confidential computing*. If there are no shapes listed that support confidential computing, verify that the region selected has support for confidential computing (refer to `Supported regions`_ above).
+Additionally, under **Image and shape**, select **Change shape** and select a shape that is marked to support *Confidential computing*. If there are no shapes listed that support confidential computing, verify that the region selected has support for confidential computing (refer to `Supported regions`_ above).
 
 For example, the *VM.Standard.E4.Flex* shape supports confidential computing in the *US West (Phoenix)* region:
 
 .. image:: enable-confidential-computing/2_confidential_shapes.png
 
-Finally, under *Security* enable :guilabel:`Confidential computing`.
+Finally, under **Security** enable **Confidential computing**.
 
 .. image:: enable-confidential-computing/3_security.png
 
@@ -128,10 +128,10 @@ Create a bare metal instance with confidential computing
 
 Bare metal instances use AMD TSME, which encrypts all system memory transparently. To create a bare metal instance with confidential computing:
 
-1. Navigate to :guilabel:`Compute` > :guilabel:`Instances` > :guilabel:`Create instance`.
-2. Under *Image and shape*, select :guilabel:`Change image` > :guilabel:`Ubuntu` and choose the desired Ubuntu release.
-3. Select :guilabel:`Change shape`, choose :guilabel:`Bare metal machine`, and select one of the supported bare metal shapes (e.g., BM.Standard.E5.192).
-4. Under *Security*, enable :guilabel:`Confidential computing`.
+1. Navigate to **Compute** > **Instances** > **Create instance**.
+2. Under **Image and shape**, select **Change image** > **Ubuntu** and choose the desired Ubuntu release.
+3. Select **Change shape**, choose **Bare metal machine**, and select one of the supported bare metal shapes (e.g., BM.Standard.E5.192).
+4. Under **Security**, enable **Confidential computing**.
 5. Complete the remaining instance configuration and launch the instance.
 
 
