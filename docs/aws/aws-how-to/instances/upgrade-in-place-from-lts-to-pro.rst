@@ -23,7 +23,7 @@ This how-to covers the second option: Upgrading to Ubuntu Pro using `AWS License
 Requirements
 ------------
 
-* The EC2 instances to be upgraded have to be Ubuntu 16.04 LTS or later
+* The EC2 instances to be upgraded have to be Ubuntu 18.04 LTS or later
 * The instances must be managed by `AWS Systems Manager`_ (SSM)
     * To check if your instances are managed by SSM, in the `SSM console`_, check if they appear as managed nodes under :guilabel:`Systems Manager` > :guilabel:`Node Management` > :guilabel:`Fleet Manager` > :guilabel:`Managed nodes`
     * If they don't, follow the `AWS instructions for configuring your instance permissions`_ or refer to this tutorial on `enabling AWS SSM`_ to create an IAM role and access your instances with SSM
